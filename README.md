@@ -10,10 +10,13 @@ The script will generate multiple possible card front for each game (one for eac
 
 # Requirements
 
-The Backloggd step will temporarily open a firefox window in the background to copy cookies from your browser. Those cookies are generated when browsing the website to ensure you are not a bot. 
-While this script does scour data, all it looks for is the played game data from the specified account, and doesn't send any of those data back anywhere. 
+This is a python project, you will need to install python and install the following packages: `requests`, `selenium`, `tqdm`, `pwinput`, `pillow`.
+FireFox is also needed for the Backloggd step.
 
-You will need a twitch developer account to connect to the IGDB API. I use IGDB to get info and covers for each game.
+You will need a twitch developer account to connect to the IGDB API. The script uses IGDB to get info and covers for each game.
+
+The Backloggd step will temporarily open a firefox window in the background to copy cookies from your browser. Those cookies are generated when browsing the website to ensure you are not a bot. 
+While this script does scour data, all it looks for is the played game data from the specified account, and doesn't send any of those data back anywhere.
 
 # Arguments
 
