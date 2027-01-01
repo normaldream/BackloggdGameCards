@@ -152,7 +152,8 @@ def get_covers_id():
 
     url = 'https://api.igdb.com/v4/covers'
     body_base = 'fields game, game_localization, image_id;`\
-                `where game=(' + ','.join(game_ids) + ') | game_localization=(' + ','.join(localisation_ids) + ');'
+                `where game=(' + ','.join(game_ids) + ')' + \
+                (' | game_localization=(' + ','.join(localisation_ids) + ')' if len(localisation_ids) > 0 else '') + ';'
     count = make_igdb_request(url=url + '/count', body=body_base).json()['count']
     data_artworks = []
     for offset in range(0, count, 500):
